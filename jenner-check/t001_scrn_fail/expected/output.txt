@@ -1,0 +1,7 @@
+                                                   The Jenner System                17:37 Friday, December 4, 2026     1
+
+                                            Obs    USUBJID    ARM
+
+                                             1     001-001    SCREEN FAILURE
+                                             2     001-003    SCREEN FAILURE
+

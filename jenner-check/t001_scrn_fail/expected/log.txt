@@ -1,0 +1,48 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* sample SDTM DM standing in for the external kass library */
+4          data work.dm;
+5          length USUBJID $12 ARM $20;
+6          input USUBJID $ ARM & $20.;
+7          datalines;
+13         ;
+14         run;
+NOTE: DATA WORK.DM
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: The data set WORK.DM has 5 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+15
+16         libname kass (work);
+NOTE: Library KASS uses 1 concatenated paths.
+17
+18         libname base_data (work);
+NOTE: Library BASE_DATA uses 1 concatenated paths.
+19
+20         /* Uploading the data to the project */
+21
+22         data base_data.scrn_fail;
+23         set kass.dm;
+24         if ARM="SCREEN FAILURE";
+25         run;
+NOTE: DATA BASE_DATA.SCRN_FAIL
+
+
+NOTE: There were 5 observations read from the data set KASS.DM.
+NOTE: The data set BASE_DATA.SCRN_FAIL has 2 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26
+27         proc print data=base_data.scrn_fail; run;
+NOTE: PROC PRINT data=BASE_DATA.SCRN_FAIL
+
+
+NOTE: There were 2 observations read from the data set BASE_DATA.SCRN_FAIL.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-04T17:37:32.373409Z",
+  "_captured_run_id": "r_c0e4a5f7832b4e7da33c1bb00ff0f8ad",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.DM has 5 observations and 2 variables.",
+    "NOTE: There were 5 observations read from the data set KASS.DM.",
+    "NOTE: The data set BASE_DATA.SCRN_FAIL has 2 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

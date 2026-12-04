@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_scrn_fail",
+  "source_file": "adamprog/scrn.sas",
+  "source_blob_sha": "cdc1760cb48f837cc8fa195c9dce05a628e7b252",
+  "source_commit": "42b3553c8ed1066ca7a68745672ac43a7cfb04f9",
+  "notes": "Screen-failure subset of SDTM DM; external libnames kass/base_data redirected to WORK and a 5-row inline DM added; the subsetting DATA step is unchanged, a PROC PRINT shows its result."
+}
